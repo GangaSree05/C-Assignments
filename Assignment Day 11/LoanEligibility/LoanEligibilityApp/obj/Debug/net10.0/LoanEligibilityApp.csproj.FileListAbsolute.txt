@@ -1,0 +1,16 @@
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.exe
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.deps.json
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.runtimeconfig.json
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.runtimeconfig.dev.json
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.dll
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\bin\Debug\net10.0\LoanEligibilityApp.pdb
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.AssemblyInfoInputs.cache
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.AssemblyInfo.cs
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.csproj.CoreCompileInputs.cache
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.dll
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\refint\LoanEligibilityApp.dll
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.pdb
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanEligibilityApp.genruntimeconfig.cache
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\ref\LoanEligibilityApp.dll
+D:\Documents\c#\LoanEligibility\LoanEligibilityApp\obj\Debug\net10.0\LoanElig.432D869C.Up2Date
