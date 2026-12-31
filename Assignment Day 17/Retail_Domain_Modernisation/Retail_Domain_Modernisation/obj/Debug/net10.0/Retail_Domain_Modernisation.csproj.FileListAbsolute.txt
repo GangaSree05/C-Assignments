@@ -1,0 +1,4 @@
+D:\Documents\c#\Retail_Domain_Modernisation\Retail_Domain_Modernisation\obj\Debug\net10.0\Retail_Domain_Modernisation.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\Retail_Domain_Modernisation\Retail_Domain_Modernisation\obj\Debug\net10.0\Retail_Domain_Modernisation.AssemblyInfoInputs.cache
+D:\Documents\c#\Retail_Domain_Modernisation\Retail_Domain_Modernisation\obj\Debug\net10.0\Retail_Domain_Modernisation.AssemblyInfo.cs
+D:\Documents\c#\Retail_Domain_Modernisation\Retail_Domain_Modernisation\obj\Debug\net10.0\Retail_Domain_Modernisation.csproj.CoreCompileInputs.cache
