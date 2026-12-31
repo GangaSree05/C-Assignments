@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Order_Validation_and_Notification/1.0.0": {
+        "runtime": {
+          "Order_Validation_and_Notification.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Order_Validation_and_Notification/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

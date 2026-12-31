@@ -1,0 +1,16 @@
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.AssemblyInfoInputs.cache
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.AssemblyInfo.cs
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.csproj.CoreCompileInputs.cache
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.exe
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.deps.json
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.runtimeconfig.json
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.runtimeconfig.dev.json
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.dll
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\bin\Debug\net10.0\Order_Validation_and_Notification.pdb
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.dll
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\refint\Order_Validation_and_Notification.dll
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.pdb
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Validation_and_Notification.genruntimeconfig.cache
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\ref\Order_Validation_and_Notification.dll
+D:\Documents\c#\Order_Validation_and_Notification\Order_Validation_and_Notification\obj\Debug\net10.0\Order_Va.E218D678.Up2Date

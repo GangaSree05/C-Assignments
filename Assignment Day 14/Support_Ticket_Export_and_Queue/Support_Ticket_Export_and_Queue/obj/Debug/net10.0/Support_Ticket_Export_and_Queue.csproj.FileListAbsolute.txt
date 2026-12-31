@@ -1,0 +1,17 @@
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.AssemblyInfoInputs.cache
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.AssemblyInfo.cs
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.csproj.CoreCompileInputs.cache
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.exe
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.deps.json
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.runtimeconfig.json
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.runtimeconfig.dev.json
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.dll
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\Support_Ticket_Export_and_Queue.pdb
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.dll
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\refint\Support_Ticket_Export_and_Queue.dll
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.pdb
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_Ticket_Export_and_Queue.genruntimeconfig.cache
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\ref\Support_Ticket_Export_and_Queue.dll
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\obj\Debug\net10.0\Support_.C6D2FF10.Up2Date
+D:\Documents\c#\Support_Ticket_Export_and_Queue\Support_Ticket_Export_and_Queue\bin\Debug\net10.0\tickets.csv

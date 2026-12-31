@@ -1,0 +1,37 @@
+[
+  {
+    "ticketNumber": 106,
+    "user": "Divya",
+    "summary": "Server down",
+    "priority": 3,
+    "createdAt": "2026-12-02T06:30:00"
+  },
+  {
+    "ticketNumber": 102,
+    "user": "Priya",
+    "summary": "Payment failure",
+    "priority": 3,
+    "createdAt": "2026-12-02T08:15:00"
+  },
+  {
+    "ticketNumber": 101,
+    "user": "Arun",
+    "summary": "Login issue",
+    "priority": 2,
+    "createdAt": "2026-12-02T09:30:00"
+  },
+  {
+    "ticketNumber": 105,
+    "user": "Priya",
+    "summary": "Password reset",
+    "priority": 2,
+    "createdAt": "2026-12-02T11:00:00"
+  },
+  {
+    "ticketNumber": 104,
+    "user": "Kumar",
+    "summary": "Network issue",
+    "priority": 1,
+    "createdAt": "2026-12-02T07:45:00"
+  }
+]

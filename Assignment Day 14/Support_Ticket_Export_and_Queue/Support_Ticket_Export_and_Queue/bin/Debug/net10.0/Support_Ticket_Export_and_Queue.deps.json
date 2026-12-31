@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Support_Ticket_Export_and_Queue/1.0.0": {
+        "runtime": {
+          "Support_Ticket_Export_and_Queue.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Support_Ticket_Export_and_Queue/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
