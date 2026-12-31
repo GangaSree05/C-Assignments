@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "dgSpecHash": "XZZlyPt4avQ=",
+  "success": true,
+  "projectFilePath": "D:\\Documents\\c#\\Loan_Rules_Test_Suite\\Loan_Rules_Test_Suite.Tests\\Loan_Rules_Test_Suite.Tests.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ganga\\.nuget\\packages\\castle.core\\5.2.1\\castle.core.5.2.1.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\coverlet.collector\\10.1.1\\coverlet.collector.10.1.1.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.applicationinsights\\2.23.0\\microsoft.applicationinsights.2.23.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.codecoverage\\18.13.0\\microsoft.codecoverage.18.13.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.extensions.dependencymodel\\8.0.2\\microsoft.extensions.dependencymodel.8.0.2.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.net.test.sdk\\18.13.0\\microsoft.net.test.sdk.18.13.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testing.extensions.telemetry\\2.5.3\\microsoft.testing.extensions.telemetry.2.5.3.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testing.extensions.trxreport.abstractions\\2.5.3\\microsoft.testing.extensions.trxreport.abstractions.2.5.3.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testing.extensions.vstestbridge\\2.5.3\\microsoft.testing.extensions.vstestbridge.2.5.3.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testing.platform\\2.5.3\\microsoft.testing.platform.2.5.3.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testing.platform.msbuild\\2.5.3\\microsoft.testing.platform.msbuild.2.5.3.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testplatform.adapterutilities\\18.12.0\\microsoft.testplatform.adapterutilities.18.12.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testplatform.objectmodel\\18.13.0\\microsoft.testplatform.objectmodel.18.13.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\microsoft.testplatform.testhost\\18.13.0\\microsoft.testplatform.testhost.18.13.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\moq\\4.21.0\\moq.4.21.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\nsubstitute\\6.2.0\\nsubstitute.6.2.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\nunit\\5.0.0\\nunit.5.0.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\nunit3testadapter\\6.4.0\\nunit3testadapter.6.4.0.nupkg.sha512",
+    "C:\\Users\\ganga\\.nuget\\packages\\system.diagnostics.eventlog\\6.0.0\\system.diagnostics.eventlog.6.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

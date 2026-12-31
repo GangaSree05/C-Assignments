@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Loan_Rules_Test_Suite.Tests/Loan_Rules_Test_Suite.Tests.csproj" />
+  <Project Path="Loan_Rules_Test_Suite/Loan_Rules_Test_Suite.csproj" />
+</Solution>
