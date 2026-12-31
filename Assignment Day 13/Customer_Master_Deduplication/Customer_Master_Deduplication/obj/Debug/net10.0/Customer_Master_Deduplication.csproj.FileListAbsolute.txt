@@ -1,0 +1,16 @@
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.AssemblyInfoInputs.cache
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.AssemblyInfo.cs
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.csproj.CoreCompileInputs.cache
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.exe
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.deps.json
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.runtimeconfig.json
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.runtimeconfig.dev.json
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.dll
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\bin\Debug\net10.0\Customer_Master_Deduplication.pdb
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.dll
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\refint\Customer_Master_Deduplication.dll
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.pdb
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer_Master_Deduplication.genruntimeconfig.cache
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\ref\Customer_Master_Deduplication.dll
+D:\Documents\c#\Customer_Master_Deduplication\Customer_Master_Deduplication\obj\Debug\net10.0\Customer.E10E6957.Up2Date

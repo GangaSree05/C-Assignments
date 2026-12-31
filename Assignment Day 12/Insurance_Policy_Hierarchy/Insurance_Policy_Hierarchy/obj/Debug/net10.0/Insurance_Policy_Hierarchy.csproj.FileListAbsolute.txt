@@ -1,0 +1,16 @@
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.exe
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.deps.json
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.runtimeconfig.json
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.runtimeconfig.dev.json
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.dll
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\bin\Debug\net10.0\Insurance_Policy_Hierarchy.pdb
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.GeneratedMSBuildEditorConfig.editorconfig
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.AssemblyInfoInputs.cache
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.AssemblyInfo.cs
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.csproj.CoreCompileInputs.cache
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.dll
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\refint\Insurance_Policy_Hierarchy.dll
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.pdb
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insurance_Policy_Hierarchy.genruntimeconfig.cache
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\ref\Insurance_Policy_Hierarchy.dll
+D:\Documents\c#\Insurance_Policy_Hierarchy\Insurance_Policy_Hierarchy\obj\Debug\net10.0\Insuranc.F61E555D.Up2Date
